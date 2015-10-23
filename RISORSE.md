@@ -1,0 +1,2 @@
+* NetBook
+* PC scolastici
